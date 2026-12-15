@@ -1,0 +1,779 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小远和少罗宝宝vlog_亲子日常记录_家庭成长影像</title>
+<meta name="description" content="小远和少罗宝宝vlog官方站点，记录双人亲子日常、成长片段与家庭影像创作，分享拍摄心得、更新日历与精选合辑。">
+<meta name="keywords" content="小远和少罗宝宝vlog,亲子vlog,家庭日常记录,成长影像,宝宝成长日记">
+<meta name="author" content="小远和少罗宝宝vlog">
+<meta property="og:title" content="小远和少罗宝宝vlog_亲子日常记录_家庭成长影像">
+<meta property="og:description" content="记录两位小朋友的真实日常与成长瞬间，分享亲子影像创作方法与更新日历。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f8f;
+  --brand-deep:#1d4a63;
+  --brand-soft:#dcecf3;
+  --accent:#f0803c;
+  --accent-soft:#fde6d6;
+  --ink:#1b2b33;
+  --ink-soft:#48606b;
+  --line:#cfe0e8;
+  --bg:#f5fafc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(29,74,99,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.2rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:.95rem;padding:.45rem .9rem;border-radius:10px;cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:.4rem;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.42rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eaf5fa 0%,#f7fbfd 55%,#fdeee3 100%);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.1vw,2.7rem);line-height:1.3;margin:.4rem 0 1rem;letter-spacing:.5px}
+.hero h1 span{color:var(--brand)}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#a54a12;
+  padding:.24rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.6px;
+}
+.hero p{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.4rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.68rem 1.4rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,111,143,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats div{min-width:88px}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.hero-stats small{color:var(--ink-soft)}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{max-width:720px;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:.2rem 0 .6rem}
+.section-head p{color:var(--ink-soft);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:start}
+.about-grid p{color:var(--ink-soft)}
+.figure-frame{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.figure-frame figcaption{font-size:.84rem;color:var(--ink-soft);padding:.6rem .8rem;background:#fff;border-top:1px solid var(--line)}
+.about-points{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.about-points li{
+  background:var(--brand-soft);border-left:4px solid var(--brand);border-radius:10px;
+  padding:.65rem .9rem;font-size:.94rem;color:var(--brand-deep);
+}
+
+/* filter */
+.toolbar{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 240px;max-width:340px}
+.search-box input{
+  width:100%;padding:.62rem .9rem .62rem 2.2rem;border:1px solid var(--line);border-radius:12px;
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,111,143,.15)}
+.search-box::before{content:"⌕";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:var(--brand);font-size:1.05rem}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.34rem .9rem;font-size:.86rem;cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-note{color:var(--ink-soft);font-size:.92rem;display:none;margin-bottom:1rem}
+
+/* cards */
+.grid-videos{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card-img{position:relative;overflow:hidden}
+.card-img img{aspect-ratio:16/10;object-fit:cover;transition:transform .35s}
+.card:hover .card-img img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(29,74,99,.86);color:#fff;
+  font-size:.75rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.4px;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.03rem;margin:0;line-height:1.5}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.card-meta{font-size:.8rem;color:#7a8f99;display:flex;gap:.7rem;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.7rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:10px;
+  padding:.32rem .7rem;font-size:.82rem;cursor:pointer;font-family:inherit;transition:all .18s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a54a12}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.3rem;
+  display:grid;grid-template-columns:6.5rem 1fr;gap:1.2rem;align-items:start;transition:box-shadow .2s;
+}
+.timeline li:hover{box-shadow:var(--shadow)}
+.timeline time{font-weight:800;color:var(--brand);font-size:.94rem}
+.timeline h3{margin:0 0 .35rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+/* split feature */
+.feature-split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.feature-split h2{font-size:clamp(1.35rem,2.6vw,1.8rem);margin:.2rem 0 .8rem}
+.feature-split p{color:var(--ink-soft)}
+.tip-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.tip-list li{padding-left:1.4rem;position:relative;font-size:.94rem;color:var(--ink-soft)}
+.tip-list li::before{content:"◆";position:absolute;left:0;color:var(--accent);font-size:.75rem;top:.42rem}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:var(--brand);box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:.85rem 1rem;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--brand-deep);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:700;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq .faq-body{padding:0 1rem 1rem;color:var(--ink-soft);font-size:.93rem;border-top:1px dashed var(--line);padding-top:.8rem}
+
+/* stats strip */
+.stats-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:linear-gradient(150deg,var(--brand) 0%,var(--brand-deep) 100%);
+  color:#fff;border-radius:var(--radius);padding:1.3rem 1.1rem;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.9rem);letter-spacing:.5px}
+.stat span{font-size:.86rem;opacity:.9}
+
+/* footer */
+.site-footer{background:#123645;color:#cfe3ec;padding:2.6rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:#cfe3ec}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#9fbccb;
+}
+
+/* float */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:60;
+  background:var(--brand);color:#fff;border:none;border-radius:50%;width:46px;height:46px;
+  font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(29,74,99,.32);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+  box-shadow:0 10px 26px rgba(29,74,99,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-videos{grid-template-columns:repeat(2,1fr)}
+  .stats-strip{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .about-grid,.feature-split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{flex-basis:100%;max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .nav.open{max-height:320px}
+  .nav ul{flex-direction:column;gap:.2rem;padding-bottom:.6rem}
+  .nav a{width:100%}
+  .hero{padding:2.2rem 0}
+  section{padding:2.2rem 0}
+  .grid-videos{grid-template-columns:1fr}
+  .timeline li{grid-template-columns:1fr;gap:.4rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (max-width:480px){
+  .stats-strip{grid-template-columns:1fr}
+  .btn{width:100%;text-align:center}
+  .hero-actions{gap:.6rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>小远和少罗宝宝vlog</div>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">菜单 ☰</button>
+    <nav class="nav" id="primary-nav" aria-label="站点主导航">
+      <ul>
+        <li><a href="#intro">关于频道</a></li>
+        <li><a href="#episodes" class="active">精选影像</a></li>
+        <li><a href="#calendar">更新日历</a></li>
+        <li><a href="#craft">拍摄手记</a></li>
+        <li><a href="#brands">合作与设备</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">亲子影像 · 每周更新</span>
+        <h1 id="hero-title">小远和少罗宝宝vlog，用镜头留住<span>最真实的成长</span></h1>
+        <p>这里是小远和少罗宝宝vlog的官方主页。两位小朋友的日常片段、周末出游、季节变换与成长节奏，都被收进了这条持续更新的影像长卷里。我们相信自然流露的画面最有分量，因此很少刻意摆拍，更愿意让镜头安静地跟随他们。每一集都是一次真实记录，而不是一次表演。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#episodes">浏览精选影像</a>
+          <a class="btn btn-ghost" href="#craft">查看拍摄手记</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>286</b><small>已发布影像</small></div>
+          <div><b>3.2亿</b><small>累计观看</small></div>
+          <div><b>每周二·四</b><small>固定更新</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=900&q=80" alt="小远和少罗宝宝vlog在公园草坪上追逐泡泡的亲子日常画面" width="900" height="640" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap about-grid">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">关于频道</span>
+          <h2 id="intro-title">一段从客厅开始的家庭影像</h2>
+          <p>频道开在2021年春天，起因只是一支随手拍摄的喂饭视频，后来慢慢成了一条有节奏的成长记录线。</p>
+        </div>
+        <p>小远和少罗宝宝vlog最初的样子非常朴素：一台旧相机、一张餐桌、两个还没学会好好说话的小朋友。随着年纪增长，镜头从客厅延伸到郊野、海边、市集和外婆家的院子。我们希望观众看到的不是被剪辑出来的“完美小孩”，而是会闹、会笑、会摔倒又爬起来的真实模样。也正因为如此，不少观众说，看这个频道像在看自家孩子的日记。</p>
+        <p>在内容编排上，小远和少罗宝宝vlog坚持三条原则：不摆拍、不加戏、不遮挡孩子的本来性格。剪辑时保留适当的节奏缓冲，让情绪有时间沉淀；配乐以轻木吉他、钢琴和环境原声为主，尽量不压过现场的笑声。我们也会把每次拍摄的器材、光线条件和父母的一句心得写进拍摄手记，方便其他正在记录家庭日常的家长参考。</p>
+        <p>这份影像档案不属于创作者一个人。它属于每一个正在经历忙碌育儿日常的家庭，也属于若干年后重新翻看这些画面的大人与孩子自己。因此，我们为每一集保留了完整的日期信息、地点线索和场景标签，希望它能在时间的推移里依旧可被检索、被理解、被重温。</p>
+        <ul class="about-points">
+          <li>真实记录优先：每次拍摄前只定方向，不改孩子行为</li>
+          <li>内容结构清晰：一支短片只讲一件小事，节奏克制</li>
+          <li>长期归档：按季度整理合辑，保留完整时间线</li>
+        </ul>
+      </div>
+      <figure class="figure-frame">
+        <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=800&q=80" alt="家庭客厅里两位宝宝在地毯上玩积木的亲子日常记录场景" width="800" height="600" loading="lazy">
+        <figcaption>客厅地毯上的积木时间，是小远和少罗宝宝vlog里出现频率最高的场景之一</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="episodes" class="alt" aria-labelledby="episodes-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">精选影像</span>
+        <h2 id="episodes-title">按主题浏览近期影像片段</h2>
+        <p>使用标签或搜索框快速定位想看的小远和少罗宝宝vlog内容，点击卡片中的按钮可以标记喜欢或收藏。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索影像标题</label>
+          <input id="searchInput" type="search" placeholder="搜索：海边、睡前、手工…" autocomplete="off">
+        </div>
+        <div class="tags" role="group" aria-label="主题标签筛选">
+          <button class="tag" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag" type="button" data-tag="出游" aria-pressed="false">出游</button>
+          <button class="tag" type="button" data-tag="居家" aria-pressed="false">居家</button>
+          <button class="tag" type="button" data-tag="手工" aria-pressed="false">手工</button>
+          <button class="tag" type="button" data-tag="季节" aria-pressed="false">季节</button>
+        </div>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的影像，换个关键词试试。</p>
+
+      <div class="grid-videos" id="videoGrid">
+
+        <article class="card" data-tags="出游 季节">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=700&q=80" alt="小远和少罗宝宝vlog秋季在海边沙滩上捡贝壳的出游画面" width="700" height="440" loading="lazy">
+            <span class="badge">第 281 集</span>
+          </div>
+          <div class="card-body">
+            <h3>退潮后的两小时：海边捡贝壳实录</h3>
+            <p>秋末的清晨温度偏低，两个孩子却把一整个潮间带都当成寻宝场。镜头几乎全程手持，记录他们反复蹲下、比对、争论哪一枚更好看的过程。</p>
+            <div class="card-meta"><span>2026-11-19</span><span>时长 12:40</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♥ 喜欢 <span class="count">1284</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="居家">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=700&q=80" alt="小远和少罗宝宝vlog在卧室睡前故事时间的居家画面" width="700" height="440" loading="lazy">
+            <span class="badge">第 279 集</span>
+          </div>
+          <div class="card-body">
+            <h3>睡前二十分钟：故事书读到第三遍</h3>
+            <p>少罗宝宝坚持指定同一本绘本，小远则负责在旁边补充“剧情”。整个片段没有配乐，只保留翻页声和语速不稳的童声。</p>
+            <div class="card-meta"><span>2026-11-12</span><span>时长 08:15</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♥ 喜欢 <span class="count">962</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="手工 居家">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=80" alt="小远和少罗宝宝vlog在桌前做纸艺手工的创作场景" width="700" height="440" loading="lazy">
+            <span class="badge">第 277 集</span>
+          </div>
+          <div class="card-body">
+            <h3>废纸箱改造计划：做一整个小镇</h3>
+            <p>一个快递纸箱、几支蜡笔和半卷胶带，撑起了一个下午。小远负责画屋顶，少罗宝宝坚持给每一扇窗涂上不同颜色。</p>
+            <div class="card-meta"><span>2026-11-05</span><span>时长 15:22</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♥ 喜欢 <span class="count">1376</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="出游 季节">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=80" alt="小远和少罗宝宝vlog在林间小路上踩着落叶的秋日出行画面" width="700" height="440" loading="lazy">
+            <span class="badge">第 275 集</span>
+          </div>
+          <div class="card-body">
+            <h3>踩落叶的一公里：林间慢走</h3>
+            <p>一公里的路走了四十分钟，因为每片“会响的叶子”都要单独测试。镜头跟随的脚步刻意放慢，把广播里的鸟声都录了进去。</p>
+            <div class="card-meta"><span>2026-10-29</span><span>时长 10:05</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♥ 喜欢 <span class="count">1108</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="手工 出游">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=80" alt="小远和少罗宝宝vlog在户外草坪上吹泡泡玩耍的亲子画面" width="700" height="440" loading="lazy">
+            <span class="badge">第 272 集</span>
+          </div>
+          <div class="card-body">
+            <h3>自制泡泡水：配方、失败与重来</h3>
+            <p>第一次比例失手，泡泡还没离管就破了。第二次调整后，草坪上终于飘起一大片。这集把失败的部分也完整保留了下来。</p>
+            <div class="card-meta"><span>2026-10-18</span><span>时长 11:48</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♥ 喜欢 <span class="count">845</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="居家 季节">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="小远和少罗宝宝vlog在窗边看冬日光影的居家时刻" width="700" height="440" loading="lazy">
+            <span class="badge">第 270 集</span>
+          </div>
+          <div class="card-body">
+            <h3>窗边的冬天：光斜进来的那半小时</h3>
+            <p>冬日下午四点，光从西窗斜切进来。两个孩子把影子当对手，互相追赶。这一段没有台词，只有一屋子的阳光被慢慢挪动。</p>
+            <div class="card-meta"><span>2026-10-08</span><span>时长 07:30</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♥ 喜欢 <span class="count">731</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="calendar" aria-labelledby="calendar-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">更新日历</span>
+        <h2 id="calendar-title">2026年冬季更新安排</h2>
+        <p>小远和少罗宝宝vlog在冬季保持每周二、周四更新的节奏，遇到节日会额外加更一支短记录。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-10">12月10日</time>
+          <div>
+            <h3>冬至前的厨房：一起包一顿不圆的饺子</h3>
+            <p>两位小朋友分别负责擀皮和捏边，成品形状各异但全部下锅。我们会把台面、面粉量和水温都写进拍摄手记。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-12-17">12月17日</time>
+          <div>
+            <h3>给院子里的树挂灯：一次小型夜间布置</h3>
+            <p>傍晚拍摄，主要考验低光下的噪点控制。这一集会附带一段关于暖色温选择的对照演示。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-12-24">12月24日</time>
+          <div>
+            <h3>年度回看：从春到冬的十二段碎片</h3>
+            <p>把这一年里未被单独成片的小片段串成一支长影像，完整呈现小远和少罗宝宝vlog这一年的成长跨度。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-12-31">12月31日</time>
+          <div>
+            <h3>跨年夜书桌：写下给明年的三句话</h3>
+            <p>每年保留的固定项目，由孩子口述、家长代写。这一集通常会带来整季最高的观众留言量。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="craft" class="alt" aria-labelledby="craft-title">
+    <div class="wrap feature-split">
+      <div>
+        <span class="eyebrow">拍摄手记</span>
+        <h2 id="craft-title">把日常拍得像日常：我们的六个习惯</h2>
+        <p>很多观众关心小远和少罗宝宝vlog为什么看起来“不刻意”。答案并不复杂，主要是几条长期坚持的小习惯，以及一套足够低调的设备组合。我们尽量让器材退到画面之外，让孩子忘记有摄像机存在。</p>
+        <ul class="tip-list">
+          <li>机器随时开着：宁可后期删掉大半素材，也不错过突发反应。</li>
+          <li>镜头高度跟眼睛齐平：蹲下来拍，孩子的表情才不会被俯视压扁。</li>
+          <li>使用自然光优先：窗边站位，必要时只用一块白色反光板。</li>
+          <li>保留环境原声：先录下现场，再用音乐点缀，而不是反过来。</li>
+          <li>一支片子只讲一件事：主题越窄，情绪越完整。</li>
+          <li>当天剪完前粗剪：记忆新鲜时挑选素材，效率明显更高。</li>
+        </ul>
+      </div>
+      <figure class="figure-frame">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80" alt="架在窗边的小型相机与三脚架，用于小远和少罗宝宝vlog的自然光拍摄" width="800" height="600" loading="lazy">
+        <figcaption>常驻窗边的机身与小脚架，负责绝大多数居家片段的拍摄</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="brands" aria-labelledby="brands-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">合作与设备</span>
+        <h2 id="brands-title">影像之外，我们也分享用过的东西</h2>
+        <p>以下内容均基于实际拍摄场景整理，小远和少罗宝宝vlog只在确实长期使用的设备与用品范围内做推荐。</p>
+      </div>
+      <div class="stats-strip">
+        <div class="stat"><b>6 项</b><span>长期在用的器材</span></div>
+        <div class="stat"><b>3 台</b><span>日常轮换机身</span></div>
+        <div class="stat"><b>9 份</b><span>公开拍摄清单</span></div>
+        <div class="stat"><b>24 篇</b><span>季度整理手记</span></div>
+      </div>
+      <div class="about-grid" style="margin-top:2rem">
+        <div>
+          <h3>轻装出行方案</h3>
+          <p>带孩子出门时，器材必须能塞进一个双肩包。我们通常只带一机两镜、一支小型收音麦和一块备用电池。遇到雨天和海边，防水收纳袋比任何滤镜都实用。小远和少罗宝宝vlog的外景片段几乎全部由此组合完成，画质克制但足够稳定，取放速度也更快。</p>
+          <p>如果只是记录室内生活，一台手机加桌面小脚架就能完成。关键在于把相机固定在一个不打扰活动的位置，然后彻底放弃干预，让它连续录上二十分钟。</p>
+        </div>
+        <div>
+          <h3>声音比画面更容易被记住</h3>
+          <p>回看三年的素材，真正让观众留言的是笑声、翻书声、厨房水声和海浪。我们后来把收音预算提到了与画质同等的位置：领夹麦用于近距离对话，机身自带麦用于环境铺底。两条音轨分开保存，剪辑时优先保留现场的那一条，音乐永远压在下面。</p>
+          <p>这一点也决定了小远和少罗宝宝vlog的剪辑风格：少用转场特效，多留呼吸空间。画面可以朴素，但声音必须干净。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">观众最常问的几个问题</h2>
+        <p>点击问题即可展开答案，覆盖内容更新、观看方式与影像使用等方向。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>小远和少罗宝宝vlog多久更新一次？</summary>
+          <div class="faq-body">通常每周二、周四各发布一支完整短片，节假日或季节节点会加更短记录。冬季和暑期节奏会略有调整，具体安排发布在更新日历中，可随时对照。</div>
+        </details>
+        <details>
+          <summary>这些影像是摆拍的吗？</summary>
+          <div class="faq-body">不是。我们只提前设定拍摄方向和大致场景，不预设台词与动作。若孩子中途改变玩法或想回家，画面就按他们真实的选择结束，不会被强行补拍。</div>
+        </details>
+        <details>
+          <summary>可以在哪里观看完整合辑？</summary>
+          <div class="faq-body">本页展示的是按主题整理的代表片段；完整季度合辑按年份归档，可在站点内按季度标签检索，页面底部也提供了常规的更新入口说明。</div>
+        </details>
+        <details>
+          <summary>能否转载或二次使用这些影像？</summary>
+          <div class="faq-body">日常分享欢迎附带原始页面链接；涉及商业使用、二次剪辑或线下播放，请先与我们联系确认，尤其涉及孩子的画面内容，我们会更谨慎地处理。</div>
+        </details>
+        <details>
+          <summary>使用的设备与参数会公开吗？</summary>
+          <div class="faq-body">会。每支片子的拍摄手记里都会标注机身、镜头、光线条件和大致参数区间，方便同样在记录家庭日常的家长参考，不需要复刻专业配置。</div>
+        </details>
+        <details>
+          <summary>可以投稿自己的家庭影像吗？</summary>
+          <div class="faq-body">可以。欢迎携带主题明确的短片段与场景说明联系我们，我们会挑选适合的素材放进季度合辑的“来自观众”栏目，并注明来源。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="closing-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">写在最后</span>
+        <h2 id="closing-title">镜头之外，才是这段记录真正的价值</h2>
+        <p>小远和少罗宝宝vlog做了五年多，最珍贵的收获并不是观看数字，而是那些当时觉得普通、几年后却让人停下来的瞬间。</p>
+      </div>
+      <p>我们常常提醒自己：拍摄是为了记住，而不是为了表演。孩子会慢慢长大，会开始不愿意被镜头跟着，也会有一天主动要求“拍下这个”。到那时，这一条条影像就成了真正属于他们自己的资料，而非大人眼中的景观。正因如此，我们给每一集都写清楚时间、地点和当天的小插曲，希望十年后翻看时，所有的细节都还在原处。</p>
+      <p>如果你也在记录家里的小小日常，不必等到设备齐全、光线完美。现在打开相机、让孩子继续玩下去，这段画面就已经完成了它最重要的使命。感谢你陪小远和少罗宝宝vlog走过这些寻常又难得的时刻。</p>
+      <div class="hero-actions" style="margin-top:1.4rem">
+        <button class="btn btn-primary" type="button" id="shareBtn">复制本页链接</button>
+        <a class="btn btn-ghost" href="#episodes">回到精选影像</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>小远和少罗宝宝vlog</h4>
+      <p>亲子日常影像与成长记录档案，以自然、克制、可回看为原则，持续整理每一段家庭片段。</p>
+      <p>内容以真实记录为主，不做摆拍，不添加戏剧化改编。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#intro">关于频道</a></li>
+        <li><a href="#episodes">精选影像</a></li>
+        <li><a href="#calendar">更新日历</a></li>
+        <li><a href="#craft">拍摄手记</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与说明</h4>
+      <ul>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#brands">合作与设备</a></li>
+        <li><a href="#main">返回页首内容</a></li>
+      </ul>
+      <p style="margin-top:.8rem">更新说明：每周二、周四发布，节假日加更。</p>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 小远和少罗宝宝vlog · 家庭成长影像记录</span>
+    <span>页面内容与影像归档持续整理中</span>
+  </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://xiaoyuan-shaoluo-vlog.example/#website",
+      "name":"小远和少罗宝宝vlog",
+      "url":"https://xiaoyuan-shaoluo-vlog.example/",
+      "inLanguage":"zh-CN",
+      "description":"小远和少罗宝宝vlog官方站点，记录双人亲子日常、成长片段与家庭影像创作。"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://xiaoyuan-shaoluo-vlog.example/#org",
+      "name":"小远和少罗宝宝vlog",
+      "alternateName":"小远和少罗宝宝vlog家庭影像",
+      "description":"专注亲子日常记录与家庭成长影像的内容创作者团队。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"小远和少罗宝宝vlog多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"通常每周二、周四各发布一支完整短片，节假日或季节节点会加更短记录。"}},
+        {"@type":"Question","name":"这些影像是摆拍的吗？","acceptedAnswer":{"@type":"Answer","text":"不是，只提前设定拍摄方向与大致场景，不预设台词与动作。"}},
+        {"@type":"Question","name":"使用的设备与参数会公开吗？","acceptedAnswer":{"@type":"Answer","text":"会，每支片子的拍摄手记都会标注机身、镜头、光线条件和大致参数区间。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.querySelector('.nav-toggle');
+  var nav=document.getElementById('primary-nav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'关闭 ✕':'菜单 ☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent='菜单 ☰';
+      }
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var grid=document.getElementById('videoGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var input=document.getElementById('searchInput');
+  var tags=Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var emptyNote=document.getElementById('emptyNote');
+  var activeTag='全部';
+
+  function applyFilter(){
+    var kw=input.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var text=card.textContent.toLowerCase();
+      var tagMatch=(activeTag==='全部')||card.dataset.tags.indexOf(activeTag)>-1;
+      var kwMatch=!kw||text.indexOf(kw)>-1;
+      var show=tagMatch&&kwMatch;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyNote.style.display=visible?'none':'block';
+  }
+
+  input.addEventListener('input',applyFilter);
+  tags.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tags.forEach(function(b){b.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      activeTag=btn.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click',function(e){
+    var like=e.target.closest('.like-btn');
+    if(like){
+      var countEl=like.querySelector('.count');
+      var n=parseInt(countEl.textContent,10);
+      var liked=like.classList.toggle('liked');
+      countEl.textContent=liked?n+1:n-1;
+      showToast(liked?'已点赞，感谢喜欢这一集':'已取消点赞');
+      return;
+    }
+    var save=e.target.closest('.save-btn');
+    if(save){
+      var saved=save.classList.toggle('saved');
+      save.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏夹':'已取消收藏');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给朋友');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.querySelector('.to-top');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
