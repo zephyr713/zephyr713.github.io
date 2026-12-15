@@ -1,0 +1,905 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>社區技術討論區2026_社區技術討論區2026技術交流_開源社群討論平台</title>
+<meta name="description" content="社區技術討論區2026是面向開發者的技術交流平台，涵蓋開源專案、前端後端與雲端運維討論，提供問答、專題活動與實戰經驗分享。">
+<meta name="keywords" content="社區技術討論區2026,技術交流,開源社群,開發者論壇">
+<meta property="og:title" content="社區技術討論區2026_技術交流與開源社群討論平台">
+<meta property="og:description" content="面向開發者的技術交流平台，聚集開源專案、架構設計與運維實踐討論。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "社區技術討論區2026",
+  "url": "https://community-tech-2026.example/",
+  "description": "面向開發者的技術交流平台，涵蓋開源專案、前端後端與雲端運維討論。",
+  "inLanguage": "zh-Hans",
+  "publisher": {
+    "@type": "Organization",
+    "name": "社區技術討論區2026",
+    "url": "https://community-tech-2026.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0f4cac;
+  --brand-light:#e8f1ff;
+  --accent:#ff7a45;
+  --ink:#17202a;
+  --ink-soft:#44546a;
+  --line:#dde5f0;
+  --bg:#f6f9fd;
+  --bg-alt:#eef4fc;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(23,52,94,.08);
+  --shadow-lg:0 16px 44px rgba(23,52,94,.14);
+  --maxw:1180px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:76px;}
+body{
+  margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);
+  line-height:1.75;font-size:clamp(.95rem,.35vw + .88rem,1.02rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--brand);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+ul{padding-left:1.2em;}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.62rem 0;flex-wrap:wrap;}
+.logo{font-weight:800;font-size:clamp(1rem,1.6vw,1.22rem);letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:.45rem;}
+.logo-dot{width:11px;height:11px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));box-shadow:0 0 0 3px var(--brand-light);}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:10px;padding:.42rem .8rem;font-size:.92rem;font-weight:600;cursor:pointer;
+}
+.nav-toggle:hover{background:#d7e6ff;}
+.site-nav ul{list-style:none;display:flex;gap:.15rem;margin:0;padding:0;flex-wrap:wrap;}
+.site-nav a{
+  display:block;padding:.45rem .72rem;border-radius:9px;font-size:.9rem;color:var(--ink-soft);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a.active{background:var(--brand-light);color:var(--brand-dark);}
+
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(1100px 420px at 88% -12%,rgba(31,111,235,.18),transparent 62%),
+    radial-gradient(700px 360px at 4% 110%,rgba(255,122,69,.14),transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg-alt) 100%);
+  padding:clamp(2.2rem,5vw,3.8rem) 0 clamp(2rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,2.8rem);align-items:center;}
+.hero h1{
+  font-size:clamp(1.55rem,3.4vw,2.5rem);line-height:1.32;margin:.2rem 0 .8rem;letter-spacing:.5px;
+}
+.hero h1 span{color:var(--brand-dark);}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;color:var(--brand-dark);
+  background:var(--brand-light);padding:.28rem .7rem;border-radius:999px;text-transform:uppercase;
+}
+.hero p.lead{color:var(--ink-soft);font-size:clamp(.95rem,1.2vw,1.06rem);margin:0 0 1.3rem;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.35rem;border-radius:11px;
+  padding:.66rem 1.25rem;font-weight:700;font-size:.94rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-light);transform:translateY(-2px);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;list-style:none;padding:0;margin:0;}
+.hero-stats li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.7rem .8rem;box-shadow:var(--shadow);}
+.hero-stats b{display:block;font-size:clamp(1.05rem,1.8vw,1.35rem);color:var(--brand-dark);}
+.hero-stats small{color:var(--ink-soft);font-size:.78rem;}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line);position:relative;background:#fff;}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.7rem .9rem;color:#fff;font-size:.8rem;
+  background:linear-gradient(180deg,transparent,rgba(9,26,52,.82));
+}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.2rem,4.5vw,3.6rem) 0;}
+.section-head{max-width:760px;margin-bottom:1.5rem;}
+.section-head h2{font-size:clamp(1.28rem,2.3vw,1.72rem);margin:.1rem 0 .5rem;line-height:1.4;}
+.section-head p{color:var(--ink-soft);margin:0;font-size:.96rem;}
+.alt{background:var(--bg-alt);}
+
+/* ---------- topics grid ---------- */
+.topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.05rem;}
+.topic-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem 1.1rem;
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column;gap:.5rem;
+}
+.topic-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:rgba(31,111,235,.4);}
+.topic-card h3{margin:0;font-size:1.02rem;color:var(--brand-dark);}
+.topic-card p{margin:0;color:var(--ink-soft);font-size:.9rem;}
+.tag-row{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:auto;padding-top:.5rem;}
+.tag{font-size:.74rem;background:var(--brand-light);color:var(--brand-dark);padding:.18rem .55rem;border-radius:999px;font-weight:600;}
+
+/* ---------- filter / search ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem;}
+.search-box{display:flex;gap:.4rem;flex:1 1 240px;min-width:0;}
+.search-box input{
+  flex:1;min-width:0;padding:.6rem .85rem;border:1px solid var(--line);border-radius:11px;font-size:.92rem;
+  font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.15);}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.34rem .85rem;font-size:.82rem;font-weight:600;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-note{font-size:.82rem;color:var(--ink-soft);margin:0 0 .8rem;}
+.thread-list{display:grid;gap:.9rem;}
+.thread{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;
+  display:grid;grid-template-columns:auto 1fr auto;gap:.9rem;align-items:start;
+  box-shadow:var(--shadow);transition:box-shadow .2s,border-color .2s,transform .2s;
+}
+.thread:hover{border-color:rgba(31,111,235,.42);box-shadow:var(--shadow-lg);transform:translateY(-3px);}
+.avatar{
+  width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid var(--brand-light);
+}
+.thread h3{margin:.1rem 0 .3rem;font-size:1rem;line-height:1.45;}
+.thread h3 a{color:var(--ink);}
+.thread h3 a:hover{color:var(--brand);}
+.thread p{margin:0 0 .5rem;color:var(--ink-soft);font-size:.88rem;}
+.thread-meta{font-size:.78rem;color:#7a8aa0;display:flex;gap:.6rem;flex-wrap:wrap;}
+.thread-side{display:flex;flex-direction:column;gap:.45rem;align-items:flex-end;}
+.pill{
+  border:1px solid var(--line);background:#fff;border-radius:999px;font-size:.78rem;font-weight:700;
+  padding:.3rem .7rem;cursor:pointer;color:var(--ink-soft);font-family:inherit;transition:.2s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.pill:hover{border-color:var(--brand);color:var(--brand-dark);}
+.pill.is-liked{background:#fff0ea;border-color:var(--accent);color:#d1500f;}
+.pill.is-saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.empty-note{padding:1.2rem;border:1px dashed var(--line);border-radius:12px;color:var(--ink-soft);text-align:center;background:#fff;}
+
+/* ---------- editorial ---------- */
+.editorial{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(1.2rem,3vw,2.2rem);align-items:start;}
+.editorial h3{font-size:1.05rem;margin:1.4rem 0 .5rem;color:var(--brand-dark);}
+.editorial h3:first-child{margin-top:0;}
+.editorial p{color:var(--ink-soft);margin:0 0 .9rem;font-size:.94rem;}
+.quote-card{
+  background:linear-gradient(160deg,var(--brand-dark),#123a7a);color:#eaf1ff;border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow-lg);position:sticky;top:88px;
+}
+.quote-card h3{color:#fff;margin:.1rem 0 .7rem;font-size:1rem;}
+.quote-card ul{margin:0;padding-left:1.1rem;font-size:.86rem;line-height:1.9;color:#cfe0ff;}
+.quote-card .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4);width:100%;margin-top:.9rem;}
+.quote-card .btn-ghost:hover{background:rgba(255,255,255,.22);}
+
+/* ---------- people ---------- */
+.people-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;}
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.person:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.person img{width:78px;height:78px;border-radius:50%;object-fit:cover;margin:0 auto .6rem;border:3px solid var(--brand-light);}
+.person h3{margin:.1rem 0 .2rem;font-size:.98rem;}
+.person .role{font-size:.78rem;color:var(--brand-dark);font-weight:700;letter-spacing:.3px;}
+.person p{font-size:.85rem;color:var(--ink-soft);margin:.5rem 0 .8rem;}
+
+/* ---------- faq ---------- */
+.faq-list{display:grid;gap:.65rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.85rem 1rem;font-size:.95rem;font-weight:700;
+  color:var(--ink);cursor:pointer;font-family:inherit;display:flex;justify-content:space-between;gap:.8rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-dark);}
+.faq-q .ic{flex:0 0 auto;width:20px;height:20px;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:.8rem;transition:transform .25s;}
+.faq-item.open .faq-q .ic{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;}
+.faq-a p{margin:0;padding:0 1rem 1rem;color:var(--ink-soft);font-size:.9rem;}
+
+/* ---------- cta ---------- */
+.cta-band{
+  background:linear-gradient(135deg,#123a7a,#1f6feb 68%,#3c8cff);
+  border-radius:20px;padding:clamp(1.5rem,4vw,2.6rem);color:#fff;display:grid;grid-template-columns:1.2fr .8fr;
+  gap:1.6rem;align-items:center;box-shadow:var(--shadow-lg);
+}
+.cta-band h2{font-size:clamp(1.2rem,2.2vw,1.6rem);margin:.1rem 0 .6rem;}
+.cta-band p{color:#d9e7ff;margin:0 0 1rem;font-size:.93rem;}
+.cta-band .btn-ghost{background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.5);}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.26);}
+.cta-form{display:flex;gap:.5rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1 1 170px;min-width:0;padding:.66rem .9rem;border-radius:11px;border:1px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.14);color:#fff;font-family:inherit;font-size:.9rem;
+}
+.cta-form input::placeholder{color:#cde0ff;}
+.cta-form input:focus{outline:2px solid #fff;background:rgba(255,255,255,.22);}
+.cta-form button{
+  padding:.66rem 1.2rem;border-radius:11px;border:none;background:var(--accent);color:#fff;font-weight:700;
+  cursor:pointer;font-family:inherit;font-size:.9rem;
+}
+.cta-form button:hover{background:#e8642e;}
+
+/* ---------- footer ---------- */
+.site-footer{background:#0d1f3c;color:#b7c8e3;padding:2.2rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .6rem;}
+.site-footer p{font-size:.86rem;margin:0 0 .7rem;line-height:1.8;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.32rem;}
+.site-footer a{color:#b7c8e3;font-size:.86rem;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.4rem;padding-top:.9rem;font-size:.78rem;color:#8fa4c6;display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap;}
+
+/* ---------- floating ui ---------- */
+.float-group{position:fixed;right:14px;bottom:16px;z-index:70;display:flex;flex-direction:column;gap:.5rem;}
+.fab{
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow-lg);font-size:1rem;font-family:inherit;
+  opacity:0;pointer-events:none;transform:translateY(8px);transition:.25s;
+}
+.fab.show{opacity:1;pointer-events:auto;transform:none;}
+.fab:hover{background:var(--brand-light);}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);z-index:90;
+  background:#0d1f3c;color:#fff;padding:.62rem 1.1rem;border-radius:11px;font-size:.86rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,26,52,.55);z-index:100;display:grid;place-items:center;padding:1rem;
+  opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto;}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.3rem;box-shadow:var(--shadow-lg);
+  transform:scale(.96);transition:transform .25s;
+}
+.modal-mask.show .modal{transform:scale(1);}
+.modal h3{margin:.1rem 0 .6rem;font-size:1.08rem;color:var(--brand-dark);}
+.modal p{font-size:.9rem;color:var(--ink-soft);margin:0 0 1rem;}
+.modal-close{
+  background:var(--brand-light);border:1px solid var(--line);border-radius:10px;padding:.42rem .9rem;
+  cursor:pointer;font-family:inherit;font-weight:600;color:var(--brand-dark);font-size:.88rem;
+}
+.modal-close:hover{background:#d7e6ff;}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s;}
+.reveal.is-in{opacity:1;transform:none;}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .editorial{grid-template-columns:1fr;}
+  .quote-card{position:static;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+  .site-nav{flex-basis:100%;max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  .site-nav.open{max-height:340px;}
+  .site-nav ul{flex-direction:column;padding:.35rem 0 .6rem;gap:.1rem;}
+  .site-nav a{padding:.6rem .7rem;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .thread{grid-template-columns:1fr;gap:.6rem;}
+  .thread .avatar{display:none;}
+  .thread-side{flex-direction:row;align-items:center;flex-wrap:wrap;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .site-header{position:static;}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .float-group{right:10px;bottom:10px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="社區技術討論區2026 首頁">
+      <span class="logo-dot" aria-hidden="true"></span>社區技術討論區2026
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 選單</button>
+    <nav class="site-nav" id="siteNav" aria-label="主要導覽">
+      <ul>
+        <li><a href="#topics">技術領域</a></li>
+        <li><a href="#threads">熱門討論</a></li>
+        <li><a href="#insight">社群觀察</a></li>
+        <li><a href="#people">活躍成員</a></li>
+        <li><a href="#faq">常見問題</a></li>
+        <li><a href="#join">加入社群</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">開放 · 協作 · 實戰</span>
+        <h1>歡迎來到<span>社區技術討論區2026</span>：一個為開發者而生的技術交流場域</h1>
+        <p class="lead">這裡沒有喧囂的廣告，只有扎實的程式碼討論。從前端框架、後端架構到雲端維運與開源專案協作，<strong>社區技術討論區2026</strong> 讓每一次提問都能換來可驗證的答案，讓每一段經驗都能沉澱為社群的共同資產。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#threads">瀏覽今日討論</a>
+          <a class="btn btn-ghost" href="#join">申請加入社群</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>28,400+</b><small>註冊開發者</small></li>
+          <li><b>136</b><small>開源專案討論版</small></li>
+          <li><b>92%</b><small>技術問題有回覆</small></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=70" alt="社區技術討論區2026的成員在線下聚會圍桌討論程式架構" loading="eager" width="1200" height="800">
+        <figcaption>社區技術討論區2026 的線下交流夜，成員圍繞分散式架構展開討論</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">討論版圖</span>
+        <h2 id="topicsTitle">社區技術討論區2026 覆蓋的七大技術方向</h2>
+        <p>我們依照實務難度與熱度，把討論區劃分為七個長期運作的技術板塊，每個板塊都有固定的主題編輯與定期整理的精華帖，方便新成員快速定位自己關心的內容。</p>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card reveal">
+          <h3>前端工程化</h3>
+          <p>從元件設計、狀態管理到建置工具鏈，討論如何讓大型前端專案在多人協作下依然保持可維護性。</p>
+          <div class="tag-row"><span class="tag">元件設計</span><span class="tag">建置工具</span></div>
+        </article>
+        <article class="topic-card reveal">
+          <h3>後端與資料層</h3>
+          <p>關聯式與文件式資料庫取捨、分散式交易、快取策略，都是這個板塊長年被反覆討論的主題。</p>
+          <div class="tag-row"><span class="tag">資料庫</span><span class="tag">分散式</span></div>
+        </article>
+        <article class="topic-card reveal">
+          <h3>雲端與維運</h3>
+          <p>容器編排、可觀測性、成本控制與故障演練，聚焦生產環境中真正會痛的那些細節。</p>
+          <div class="tag-row"><span class="tag">容器</span><span class="tag">可觀測性</span></div>
+        </article>
+        <article class="topic-card reveal">
+          <h3>開源協作</h3>
+          <p>如何提一份能被合併的 Pull Request、如何撰寫貢獻指南，以及授權條款的實務選擇。</p>
+          <div class="tag-row"><span class="tag">開源</span><span class="tag">貢獻流程</span></div>
+        </article>
+        <article class="topic-card reveal">
+          <h3>行動端與跨平台</h3>
+          <p>原生與跨平台方案的效能邊界、離線資料同步，以及不同裝置上的互動一致性難題。</p>
+          <div class="tag-row"><span class="tag">行動端</span><span class="tag">效能</span></div>
+        </article>
+        <article class="topic-card reveal">
+          <h3>資料與人工智慧應用</h3>
+          <p>模型服務化、提示工程與資料管線的工程實踐，討論重點永遠是「在生產環境中跑得穩」。</p>
+          <div class="tag-row"><span class="tag">資料管線</span><span class="tag">模型服務</span></div>
+        </article>
+        <article class="topic-card reveal">
+          <h3>安全與合規</h3>
+          <p>從依賴套件掃描到權限最小化，社群成員分享真實的漏洞回應與稽核準備經驗。</p>
+          <div class="tag-row"><span class="tag">安全</span><span class="tag">合規</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- THREADS -->
+  <section id="threads" class="alt" aria-labelledby="threadsTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">即時動態</span>
+        <h2 id="threadsTitle">正在社區技術討論區2026 發燒的討論</h2>
+        <p>以下為本期精選的熱門主題，你可以用關鍵字搜尋，或用標籤快速篩選。點擊「讚」與「收藏」會即時反映在你的瀏覽器端，方便稍後回頭閱讀。</p>
+      </div>
+
+      <div class="toolbar reveal">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜尋討論標題、技術關鍵字，例如：快取、容器、貢獻指南" aria-label="搜尋討論">
+          <button class="btn btn-ghost" type="button" id="clearSearch">清除</button>
+        </div>
+        <div class="chips" id="tagChips" role="group" aria-label="標籤篩選">
+          <button class="chip is-active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="前端" type="button">前端</button>
+          <button class="chip" data-tag="後端" type="button">後端</button>
+          <button class="chip" data-tag="維運" type="button">維運</button>
+          <button class="chip" data-tag="開源" type="button">開源</button>
+          <button class="chip" data-tag="安全" type="button">安全</button>
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote" aria-live="polite">目前顯示 6 則討論。</p>
+
+      <div class="thread-list" id="threadList">
+
+        <article class="thread" data-tags="後端 維運" data-title="百萬級快取失效風暴的處理經驗">
+          <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=60" alt="社區技術討論區2026 後端板塊版主在線上會議中分享快取架構" loading="lazy" width="160" height="160">
+          <div>
+            <h3><a href="#threads">百萬級快取失效風暴的處理經驗：我們如何用分層 TTL 撐過去</a></h3>
+            <p>上週線上砍量後，快取瞬間全部回源，資料庫連線數直接打爆。完整記錄我們如何透過分層 TTL、預熱腳本與降級開關把服務救回來，並給出可複用的檢查清單。</p>
+            <div class="thread-meta">
+              <span>版主 · 林彥均</span><span>#後端</span><span>#維運</span><span>瀏覽 3,842</span>
+            </div>
+          </div>
+          <div class="thread-side">
+            <button class="pill like-btn" type="button" aria-label="按讚">❤ <span class="like-num">128</span></button>
+            <button class="pill save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="thread" data-tags="前端" data-title="元件庫設計系統的維護邊界">
+          <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=60" alt="社區技術討論區2026 前端工程師在桌面電腦前檢視設計系統元件" loading="lazy" width="160" height="160">
+          <div>
+            <h3><a href="#threads">元件庫設計系統的維護邊界：什麼該抽象、什麼該留給業務</a></h3>
+            <p>討論長期維護設計系統時，抽象層級太深反而拖慢交付。整理社群三種主流做法，並附上我們團隊放棄過度抽象的實際案例。</p>
+            <div class="thread-meta">
+              <span>編輯 · 陳思樺</span><span>#前端</span><span>瀏覽 2,615</span>
+            </div>
+          </div>
+          <div class="thread-side">
+            <button class="pill like-btn" type="button" aria-label="按讚">❤ <span class="like-num">96</span></button>
+            <button class="pill save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="thread" data-tags="開源" data-title="第一次被接受的開源貢獻完整紀錄">
+          <img class="avatar" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=160&q=60" alt="社區技術討論區2026 青年開發者分享提交開源貢獻的螢幕紀錄" loading="lazy" width="160" height="160">
+          <div>
+            <h3><a href="#threads">第一次被接受的開源貢獻完整紀錄：從挑 issue 到通過覆核</a></h3>
+            <p>把整個流程拆成七步，包含如何讀懂貢獻指南、如何回應審查意見，以及被要求拆分提交時該怎麼處理。</p>
+            <div class="thread-meta">
+              <span>成員 · 吳柏廷</span><span>#開源</span><span>瀏覽 1,930</span>
+            </div>
+          </div>
+          <div class="thread-side">
+            <button class="pill like-btn" type="button" aria-label="按讚">❤ <span class="like-num">74</span></button>
+            <button class="pill save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="thread" data-tags="維運 安全" data-title="容器映像檔體積瘦身的實測對照">
+          <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=60" alt="社區技術討論區2026 維運工程師示範容器映像檔瘦身流程" loading="lazy" width="160" height="160">
+          <div>
+            <h3><a href="#threads">容器映像檔體積瘦身的實測對照：從 820MB 到 96MB</a></h3>
+            <p>同一份服務用四種方式打包，逐項比較建置時間、映像檔大小與啟動速度，同時指出瘦身之後要小心補回的安全掃描環節。</p>
+            <div class="thread-meta">
+              <span>編輯 · 沈柏言</span><span>#維運</span><span>#安全</span><span>瀏覽 4,107</span>
+            </div>
+          </div>
+          <div class="thread-side">
+            <button class="pill like-btn" type="button" aria-label="按讚">❤ <span class="like-num">171</span></button>
+            <button class="pill save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="thread" data-tags="安全" data-title="依賴套件漏洞回應的二十四小時">
+          <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=60" alt="社區技術討論區2026 安全板塊成員整理漏洞回應流程文件" loading="lazy" width="160" height="160">
+          <div>
+            <h3><a href="#threads">依賴套件漏洞回應的二十四小時：分級、通報與修補排程</a></h3>
+            <p>社群共同整理的應變模板，說明如何在維持交付節奏的同時，把高風險漏洞壓在最短時間內完成處置。</p>
+            <div class="thread-meta">
+              <span>成員 · 鄭雅涵</span><span>#安全</span><span>瀏覽 1,486</span>
+            </div>
+          </div>
+          <div class="thread-side">
+            <button class="pill like-btn" type="button" aria-label="按讚">❤ <span class="like-num">63</span></button>
+            <button class="pill save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="thread" data-tags="前端 後端" data-title="檢索介面的前後端責任切分">
+          <img class="avatar" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=160&q=60" alt="社區技術討論區2026 工程師討論檢索介面的前後端責任切分" loading="lazy" width="160" height="160">
+          <div>
+            <h3><a href="#threads">檢索介面的前後端責任切分：即時篩選該放在哪一層</a></h3>
+            <p>當資料量介於「完全放前端太大、全打後端又太慢」的灰色地帶，該怎麼設計？社群彙整了五種可落地的折衷方案。</p>
+            <div class="thread-meta">
+              <span>版主 · 何書維</span><span>#前端</span><span>#後端</span><span>瀏覽 2,944</span>
+            </div>
+          </div>
+          <div class="thread-side">
+            <button class="pill like-btn" type="button" aria-label="按讚">❤ <span class="like-num">118</span></button>
+            <button class="pill save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>沒有符合條件的討論，換個關鍵字或取消標籤篩選試試看。</p>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">社群觀察</span>
+        <h2 id="insightTitle">為什麼社區技術討論區2026 的討論特別耐讀</h2>
+        <p>技術社群眾多，但能長期維持品質的卻不多。我們在運作規則與成員結構上做了幾個不太一樣的選擇，也因此在 2026 年收到不少讀者回饋說，這裡的問答「像在讀工程筆記，而不是論壇口水戰」。</p>
+      </div>
+
+      <div class="editorial reveal">
+        <div>
+          <h3>一、提問要有上下文，回答要有根據</h3>
+          <p>社區技術討論區2026 在發帖時強制區分「現象、環境、已嘗試方案」三個欄位。這個看似繁瑣的設計，讓回答者不必再花三輪對話確認基本資訊，也讓後來到訪的人能直接從標題判斷這帖是否符合自己的情境。半年下來，重複提問的比例明顯下降，而首次回覆就能命中問題核心的比例則穩定維持在七成以上。</p>
+
+          <h3>二、把精華帖當成持續維護的產品</h3>
+          <p>多數論壇的「精華」是贊數排序的副產品，放久了就會過時。我們的做法是讓每個技術板塊都有主題編輯，定期巡查高瀏覽帖，遇到版本演進或工具汰換時，編輯會在原帖下方追加「更新說明」，保留舊版本的討論脈絡而不直接覆寫。這樣一來，一篇三年前關於建置快取的討論，今天仍然能給出完整的演進視角。</p>
+
+          <h3>三、新人保護與資深激勵並行</h3>
+          <p>新手問題往往被資深成員視為噪音，但社群活力的來源恰恰是新人的第一則留言。討論區因此設計了「引導回應」機制：新手帖會優先推送給擅長該領域、且近期回覆品質高的成員，並以可視化的徽章呈現貢獻深度，讓耐心解答的人得到應得的辨識度。我們也刻意避免以單純的發帖數量作為排名依據，減少為了刷存在感而產生的低品質回文。</p>
+
+          <h3>四、線上討論與線下聚會互相餵養</h3>
+          <p>每季我們會挑出討論熱度最高但尚未定論的三個題目，辦一場小型線下交流夜，由提問者本人到場說明背景，現場記錄再整理回線上板塊。這種來回讓議題能從「誰對誰錯」推進到「在什麼條件下各自成立」，也讓許多素未謀面的成員因此成為長期的技術夥伴。</p>
+
+          <h3>五、透明的治理與來去自如的邊界</h3>
+          <p>討論區的規則變更一律公開徵詢，反對意見會與共識結論並列保存。成員可以隨時匯出自己的發言紀錄、選擇隱身或退出，資料處理方式寫在顯眼的說明頁裡。我們相信，願意讓成員容易離開的社群，反而更能留住真正重視這裡的人。</p>
+        </div>
+
+        <aside class="quote-card" aria-label="社群數據摘要">
+          <h3>本期社群數據摘要</h3>
+          <ul>
+            <li>平均首次回覆時間：47 分鐘</li>
+            <li>問答二次覆核率：68%</li>
+            <li>精華帖年度更新數：214 篇</li>
+            <li>線下交流夜參與人次：1,320</li>
+            <li>成員持續活躍月數中位數：9 個月</li>
+          </ul>
+          <button class="btn btn-ghost" type="button" id="copyBtn">複製本頁連結</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- PEOPLE -->
+  <section id="people" class="alt" aria-labelledby="peopleTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">活躍成員</span>
+        <h2 id="peopleTitle">本期社區技術討論區2026 的活躍貢獻者</h2>
+        <p>這些成員長期在各自的板塊提供高品質回覆與整理工作。點擊「成員資訊」可以查看他們在討論區中的參與領域與近況。</p>
+      </div>
+      <div class="people-grid">
+        <article class="person reveal">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=240&q=60" alt="社區技術討論區2026 後端板塊版主林彥均的個人頭像" loading="lazy" width="240" height="240">
+          <h3>林彥均</h3>
+          <p class="role">後端板塊版主</p>
+          <p>專注於高併發系統與快取策略，累積撰寫超過 60 篇實戰紀錄帖。</p>
+          <button class="pill person-btn" type="button" data-name="林彥均" data-info="主導後端與資料層板塊的問答覆核，擅長分散式交易與快取一致性議題，近期正在整理一份可複用的故障演練腳本。">成員資訊</button>
+        </article>
+        <article class="person reveal">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=240&q=60" alt="社區技術討論區2026 前端主題編輯陳思樺的個人頭像" loading="lazy" width="240" height="240">
+          <h3>陳思樺</h3>
+          <p class="role">前端主題編輯</p>
+          <p>長期關注元件設計系統與前端工程化，主張以取捨清晰取代過度抽象。</p>
+          <button class="pill person-btn" type="button" data-name="陳思樺" data-info="負責前端工程化板塊的精華帖維護，近半年整理了建置工具鏈選型與大型專案可維護性兩個系列專題。">成員資訊</button>
+        </article>
+        <article class="person reveal">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=240&q=60" alt="社區技術討論區2026 維運板塊編輯沈柏言的個人頭像" loading="lazy" width="240" height="240">
+          <h3>沈柏言</h3>
+          <p class="role">維運板塊編輯</p>
+          <p>專研容器映像檔最佳化與可觀測性建設，偏好用數據說話。</p>
+          <button class="pill person-btn" type="button" data-name="沈柏言" data-info="主導雲端與維運板塊的實測系列，常以同環境對照組的方式呈現方案差異，提醒讀者注意瘦身帶來的副作用。">成員資訊</button>
+        </article>
+        <article class="person reveal">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=240&q=60" alt="社區技術討論區2026 安全板塊成員鄭雅涵的個人頭像" loading="lazy" width="240" height="240">
+          <h3>鄭雅涵</h3>
+          <p class="role">安全板塊成員</p>
+          <p>負責漏洞回應流程的社群模板維護，重視可執行的應變步驟。</p>
+          <button class="pill person-btn" type="button" data-name="鄭雅涵" data-info="協助推動安全與合規板塊的常態化討論，近期的重點是把稽核準備拆解成日常可執行的小任務。">成員資訊</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">常見問題</span>
+        <h2 id="faqTitle">關於社區技術討論區2026 的常見問題</h2>
+        <p>加入前最常被問到的幾個問題，我們直接寫在這裡，省去你來回詢問的時間。</p>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">加入社區技術討論區2026 需要付費嗎？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>基本閱讀與發問完全免費。我們另外提供自願性的支持會員方案，用於負擔線下交流夜與精華帖維護成本，支持會員可獲得活動優先報名資格與議題整理電子稿，但不會因此取得額外的技術解答權限。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我不是工程師，只是對技術好奇，可以參與嗎？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。討論區設有「技術入門與概念釐清」板塊，明確歡迎非專業背景的提問。只要你願意把聽不懂的地方寫清楚，就會有成員用生活化的比喻協助理解，這類討論經常成為新成員留下來的第一步。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">發帖的內容會被公開搜尋到嗎？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>公開板塊的討論會被搜尋引擎索引，這是讓知識被更多人找到的方式。若涉及公司內部資訊或敏感案例，你可以選擇發在限定可見的半公開板塊，該板塊只對已驗證成員開放，且不會出現在搜尋結果中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何成為主題編輯或板塊版主？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我們不會主動指派，而是從長期穩定提供高品質回覆的成員中邀請。如果你在特定領域已累積一定數量的實戰帖，可以透過「加入社群」入口告知你的領域與意願，編輯團隊會在下一輪招募時與你聯繫並說明工作範圍。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2 id="joinTitle">把你的問題帶進社區技術討論區2026</h2>
+          <p>不論是一個卡了三天的效能瓶頸，還是一份想請人幫忙看過的文件，這裡都有人願意花時間讀完並給出有根據的回覆。留下你的信箱，我們會寄送最新的精華帖週報與活動通知。</p>
+          <a class="btn btn-ghost" href="#threads">先看看大家在聊什麼</a>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px;">電子郵件</label>
+          <input id="emailInput" type="email" placeholder="你的電子郵件地址" required>
+          <button type="submit">訂閱週報</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>社區技術討論區2026</h3>
+        <p>一個以實戰經驗為核心的開發者技術交流平台。我們相信好的討論應該留下脈絡、留下依據，也留下讓後人接着往下走的空間。社區技術討論區2026 持續維護公開的治理規則與精華帖更新機制，讓每一則發問都有機會成為下一個人的解答。</p>
+        <p>討論範圍涵蓋前端工程化、後端架構、雲端維運、開源協作與安全實務。</p>
+      </div>
+      <div>
+        <h3>快速導覽</h3>
+        <ul>
+          <li><a href="#topics">七大技術領域</a></li>
+          <li><a href="#threads">熱門討論列表</a></li>
+          <li><a href="#insight">社群觀察與數據</a></li>
+          <li><a href="#people">活躍成員介紹</a></li>
+          <li><a href="#faq">常見問題</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>社群資訊</h3>
+        <ul>
+          <li><a href="#join">訂閱精華帖週報</a></li>
+          <li><a href="#threads">參與技術討論</a></li>
+          <li><a href="#insight">閱讀治理規則</a></li>
+          <li><a href="#top">回到頁面頂端</a></li>
+        </ul>
+        <p style="margin-top:.7rem;">更新日期：2026 年 12 月 3 日</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 社區技術討論區2026 · 保留所有權利</span>
+      <span>以實戰經驗為本的開發者技術交流社群</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-group">
+  <button class="fab" id="topBtn" type="button" aria-label="回到頂端">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">成員資訊</h3>
+    <p id="modalBody"></p>
+    <button class="modal-close" id="modalClose" type="button">關閉</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* like & save */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('is-liked');
+      numEl.textContent = liked ? (n + 1) : (n - 1);
+      showToast(liked ? '已按讚，感謝你的回應' : '已取消按讚');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入你的收藏清單' : '已移除收藏');
+    });
+  });
+
+  /* search + tag filter */
+  var searchInput = document.getElementById('searchInput');
+  var clearBtn = document.getElementById('clearSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#tagChips .chip'));
+  var threads = Array.prototype.slice.call(document.querySelectorAll('#threadList .thread'));
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    threads.forEach(function(t){
+      var tags = t.getAttribute('data-tags') || '';
+      var title = (t.getAttribute('data-title') || '').toLowerCase();
+      var text = t.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var qOk = !q || title.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      t.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    resultNote.textContent = '目前顯示 ' + shown + ' 則討論。';
+    emptyNote.hidden = shown !== 0;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    activeTag = 'all';
+    chips.forEach(function(c){ c.classList.toggle('is-active', c.dataset.tag === 'all'); });
+    applyFilter();
+    searchInput.focus();
+  });
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      activeTag = c.dataset.tag;
+      chips.forEach(function(x){ x.classList.toggle('is-active', x === c); });
+      applyFilter();
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本頁連結已複製到剪貼簿');
+      }, function(){
+        showToast('複製失敗，請手動複製網址');
+      });
+    } else {
+      showToast('此瀏覽器不支援自動複製，請手動複製網址');
+    }
+  });
+
+  /* faq accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* person modal */
+  var mask = document.getElementById('modalMask');
+  var modalBody = document.getElementById('modalBody');
+  var lastFocus = null;
+  document.querySelectorAll('.person-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      lastFocus = btn;
+      modalBody.textContent = btn.dataset.name + '：' + btn.dataset.info;
+      mask.classList.add('show');
+      mask.setAttribute('aria-hidden','false');
+      document.getElementById('modalClose').focus();
+    });
+  });
+  function closeModal(){
+    mask.classList.remove('show');
+    mask.setAttribute('aria-hidden','true');
+    if(lastFocus) lastFocus.focus();
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+
+  /* join form */
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('emailInput');
+    var v = input.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      showToast('請輸入有效的電子郵件地址');
+      input.focus();
+      return;
+    }
+    showToast('訂閱成功，週報將寄送到你的信箱');
+    input.value = '';
+  });
+
+  /* back to top */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* reveal on scroll */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('is-in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('is-in'); });
+  }
+})();
+</script>
+</body>
+</html>
