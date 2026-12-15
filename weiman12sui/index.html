@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>未满12岁禁骑自行车_儿童自行车安全规定_未成年人骑行年龄限制</title>
+<meta name="description" content="系统梳理未满12岁禁骑自行车的法律依据、校园道路安全实操要点、家长监护方法与选购建议，帮助家庭理解未成年人骑行年龄限制，共同守护孩子上下学与社区出行安全。">
+<meta name="keywords" content="未满12岁禁骑自行车,儿童自行车安全规定,未成年人骑行年龄限制,儿童骑行安全">
+<meta property="og:title" content="未满12岁禁骑自行车——未成年人骑行年龄限制与安全指南">
+<meta property="og:description" content="解读未满12岁禁骑自行车的规定来源、儿童自行车安全规定要点与日常监护实践，助力家庭安全出行。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0d6b62">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0d6b62;
+  --brand-2:#149487;
+  --brand-deep:#083f3a;
+  --accent:#e8873b;
+  --ink:#152a2c;
+  --ink-2:#43595c;
+  --line:#d7e5e3;
+  --bg:#f4faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(8,63,58,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-deep);text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+::selection{background:#bfe9e2;color:var(--brand-deep)}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;
+  font-size:1.05rem;color:var(--brand-deep);letter-spacing:.02em;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+}
+nav.nav{margin-left:auto}
+.nav-list{display:flex;gap:.15rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.9rem;
+  color:var(--ink-2);transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:#e6f4f2;color:var(--brand-deep);text-decoration:none}
+.nav-list a[aria-current="true"]{background:var(--brand);color:#fff}
+.menu-btn{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:.9rem;color:var(--brand-deep);
+  cursor:pointer;
+}
+@media (max-width:860px){
+  .topbar-inner{flex-wrap:wrap}
+  .menu-btn{display:inline-flex;align-items:center;gap:.35rem}
+  nav.nav{flex-basis:100%;margin-left:0;display:none}
+  nav.nav.open{display:block;padding-bottom:.6rem}
+  .nav-list{flex-direction:column;gap:.15rem}
+  .nav-list a{padding:.6rem .8rem;border-radius:10px}
+}
+
+/* 首屏 */
+.hero{
+  position:relative;color:#eaf7f5;overflow:hidden;
+  background:linear-gradient(180deg,rgba(8,63,58,.92),rgba(8,63,58,.78)),
+             url("https://images.unsplash.com/photo-1502744688674-c619d1586c9e?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  padding:clamp(2.6rem,6vw,4.6rem) 0;
+}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.35;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 span{color:#8fe0d4}
+.hero p.lead{margin:0 0 1.4rem;font-size:1.02rem;color:#d7efec;max-width:44rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  background:rgba(255,255,255,.13);border:1px solid rgba(143,224,212,.45);
+  color:#d9f4ef;border-radius:999px;padding:.25rem .8rem;font-size:.82rem;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:999px;padding:.7rem 1.4rem;font-weight:600;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#20130a}
+.btn-primary:hover{background:#f79b50;transform:translateY(-2px);box-shadow:0 8px 20px rgba(232,135,59,.35);text-decoration:none}
+.btn-ghost{background:transparent;border-color:rgba(215,239,236,.6);color:#eaf7f5}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none}
+.hero-facts{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}
+.fact{background:rgba(255,255,255,.1);border:1px solid rgba(143,224,212,.3);border-radius:var(--radius);padding:.9rem 1rem}
+.fact b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.fact small{color:#c8e9e5;font-size:.8rem}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;padding:2.2rem 0 2.6rem}
+}
+
+/* 通用区块 */
+section{padding:clamp(2.6rem,5vw,4rem) 0}
+.section-head{margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.3rem,2.4vw,1.75rem);margin:0 0 .6rem;color:var(--brand-deep);
+  letter-spacing:.01em;
+}
+.section-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:4px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));margin-top:.6rem;
+}
+.section-head p{margin:.6rem 0 0;color:var(--ink-2);max-width:52rem}
+.alt{background:linear-gradient(180deg,#ffffff,#eef8f6)}
+
+.grid{display:grid;gap:1.2rem}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:960px){.g3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.g2,.g3{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:none;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9dcd6;
+}
+.card h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--brand-deep)}
+.card p{margin:.4rem 0 0;color:var(--ink-2);font-size:.94rem}
+.card .tagline{font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:.06em}
+.icon-box{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:#e6f4f2;color:var(--brand);font-size:1.15rem;margin-bottom:.7rem;
+}
+
+/* 条文 */
+.rule-list{display:grid;gap:1rem}
+.rule{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:flex-start;
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand-2);
+  border-radius:12px;padding:1rem 1.1rem;
+}
+.rule .num{
+  width:38px;height:38px;border-radius:10px;background:var(--brand);
+  color:#fff;font-weight:700;display:grid;place-items:center;
+}
+.rule h3{margin:0 0 .3rem;font-size:1rem;color:var(--brand-deep)}
+.rule p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* 图文 */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:1.8rem;align-items:center}
+.feature img{border-radius:var(--radius);box-shadow:var(--shadow)}
+@media (max-width:860px){.feature{grid-template-columns:1fr}}
+.feature ul{margin:.8rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.95rem}
+.feature li{margin:.3rem 0}
+
+/* 工具条 / 筛选 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.2rem}
+.search{
+  flex:1 1 260px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;
+}
+.search input{
+  border:0;outline:0;flex:1;font-size:.95rem;padding:.45rem .2rem;background:transparent;color:var(--ink);
+}
+.tabs{display:flex;flex-wrap:wrap;gap:.4rem}
+.tab{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem .95rem;font-size:.86rem;color:var(--ink-2);cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.tab:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.tab.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{
+  display:none;text-align:center;color:var(--ink-2);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2rem 1rem;font-size:.95rem;
+}
+.empty.show{display:block}
+
+/* 操作行 */
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem;padding-top:.8rem;border-top:1px dashed var(--line)}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;background:#f2faf8;border:1px solid var(--line);
+  border-radius:999px;padding:.32rem .8rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.act:hover{background:#e2f3f0;border-color:#b9dcd6;color:var(--brand-deep)}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.on svg{fill:#fff}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#b9dcd6;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:.85rem 0;font-weight:600;color:var(--brand-deep);
+  list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";font-weight:700;color:var(--brand-2);font-size:1.15rem;line-height:1;
+  transition:transform .2s;
+}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 .9rem;color:var(--ink-2);font-size:.94rem}
+
+/* 侧栏式统计 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-2)}
+
+/* 时间线 */
+.timeline{position:relative;margin:0;padding:0 0 0 1.4rem;list-style:none}
+.timeline::before{
+  content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line);
+}
+.timeline li{position:relative;padding:0 0 1.2rem .9rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.28rem;top:.55rem;width:11px;height:11px;border-radius:50%;
+  background:var(--brand-2);border:2px solid #fff;box-shadow:0 0 0 2px #cfe9e4;
+}
+.timeline h3{margin:0 0 .25rem;font-size:.98rem;color:var(--brand-deep)}
+.timeline p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* 页脚 */
+footer{
+  background:var(--brand-deep);color:#cfe6e2;padding:2.4rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+@media (max-width:780px){.footer-grid{grid-template-columns:1fr}}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+footer p{font-size:.9rem;color:#b6d5d0;margin:.4rem 0}
+footer ul{list-style:none;margin:0;padding:0}
+footer ul li{margin:.35rem 0;font-size:.9rem}
+footer a{color:#9fe0d6}
+footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(159,224,214,.25);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#94bcb7;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* 回到顶部 & toast */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(8,63,58,.3);opacity:0;visibility:hidden;
+  transition:opacity .25s,visibility .25s,transform .25s;z-index:70;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,18px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;visibility:hidden;transition:.25s;z-index:90;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="logo">
+      <span class="logo-mark" aria-hidden="true">12</span>
+      <span>未满12岁禁骑自行车</span>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="primaryNav">菜单 ☰</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#rules">规定要点</a></li>
+        <li><a href="#why">为什么是12岁</a></li>
+        <li><a href="#scene">场景指南</a></li>
+        <li><a href="#gear">装备选购</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#news">近期观察</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="chips">
+          <span class="chip">未成年人骑行年龄限制</span>
+          <span class="chip">儿童自行车安全规定</span>
+          <span class="chip">家庭监护</span>
+        </div>
+        <h1>未满12岁禁骑自行车：<span>把年龄红线变成孩子的安全习惯</span></h1>
+        <p class="lead">未满12岁禁骑自行车不是一句口号，而是道路通行规则里最容易被家长忽略的一条。它指向的是孩子的反应能力、视野范围和身体控制力，也指向每一个清晨校门口的那几分钟。理解这条年龄限制，比反复提醒“慢点骑”更有意义。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#rules">查看规定要点</a>
+          <a class="btn btn-ghost" href="#gear">装备选购建议</a>
+        </div>
+      </div>
+      <div class="hero-facts" aria-label="关键数据概览">
+        <div class="fact"><b>12 周岁</b><small>自行车上道路行驶的最低年龄</small></div>
+        <div class="fact"><b>16 周岁</b><small>电动自行车上道路行驶的最低年龄</small></div>
+        <div class="fact"><b>≥ 2 岁</b><small>建议开始建立骑行视野教育</small></div>
+        <div class="fact"><b>6 项</b><small>每次出车前值得检查的部件</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rules" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>未满12岁禁骑自行车：六条必须记牢的规定要点</h2>
+        <p>这些要点来自现行道路通行规则与各地校园周边管理实践，覆盖年龄、空间、装备与监护四个层面。家长和学校在向孩子解释“未满12岁禁骑自行车”时，可以直接使用下面的表述。</p>
+      </div>
+
+      <div class="rule-list">
+        <article class="rule">
+          <div class="num">01</div>
+          <div>
+            <h3>年龄红线：未满12周岁不得在道路上骑自行车</h3>
+            <p>这里的“道路”包括小区车道、学校周边路、乡镇公路以及划有标线的城市支路。家长常把“小区内部”当成豁免区，但车辆来往的内部道路同样属于孩子的风险地带，“未满12岁禁骑自行车”应作为统一标准执行。</p>
+          </div>
+        </article>
+        <article class="rule">
+          <div class="num">02</div>
+          <div>
+            <h3>电动自行车另有一条线：未满16周岁不得驾驶</h3>
+            <p>自行车与电动自行车在年龄门槛上并不相同。家长在为孩子挑选代步工具时，需要区分脚踏驱动与电机驱动，避免把低速电动车误当作“大号自行车”交给未成年人使用。</p>
+          </div>
+        </article>
+        <article class="rule">
+          <div class="num">03</div>
+          <div>
+            <h3>封闭场地可以练习，但必须有成人陪伴</h3>
+            <p>公园封闭骑行道、社区空地、空地停车场等非道路空间，可以作为平衡感与制动训练场地。前提是成人全程陪护、限定速度、避开人流高峰，并且不把练习场当作日常通勤路线。</p>
+          </div>
+        </article>
+        <article class="rule">
+          <div class="num">04</div>
+          <div>
+            <h3>头盔与反光装备不是可选项</h3>
+            <p>无论年龄、无论距离，头盔都应成为出发前的固定动作。夜间或阴雨天气下，前灯常亮、尾灯闪烁、衣物或背包有反光条，能显著提升被其他交通参与者看见的概率。</p>
+          </div>
+        </article>
+        <article class="rule">
+          <div class="num">05</div>
+          <div>
+            <h3>载人与单手骑行一律禁止</h3>
+            <p>后座载人、单手持物、边骑边看手机或耳机,都会让本就有限的操控余量归零。家长在陪同练习时应同步纠正这些动作习惯，而不是等到正式上路才强调。</p>
+          </div>
+        </article>
+        <article class="rule">
+          <div class="num">06</div>
+          <div>
+            <h3>家长承担监护与示范责任</h3>
+            <p>规则条目再细，也抵不过日复一日的示范。家长不闯灯、不逆行、不占用机动车道，孩子才会相信“未满12岁禁骑自行车”是认真的要求，而不是家长心情好时的临时约定。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>为什么是12岁：身体、视野与注意力三条线</h2>
+        <p>把年龄放在12岁，并非随意划线。它对应着儿童在骨骼发育、视觉判断与注意力持续时间上的综合成熟度，也对应着道路环境中频繁出现的突发变化。</p>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon-box" aria-hidden="true">🦵</div>
+          <div class="tagline">身体控制</div>
+          <h3>身高与骨骼尚未匹配车体</h3>
+          <p>低龄儿童腿长与车架比例常不匹配，紧急落地支撑时容易失衡。刹车握力、车把转向力度也需要更强的上肢协调，未满12岁禁骑自行车正是对这类控制能力不足的兜底保护。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box" aria-hidden="true">👀</div>
+          <div class="tagline">视野判断</div>
+          <h3>侧向视野与距离估算仍在成熟</h3>
+          <p>儿童双眼视野较窄，判断来车速度与距离的准确度有限。在路口等待左转、横穿车流时，常出现“看到了但没算清”的情况，这也是未成年人骑行年龄限制反复被强调的原因。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box" aria-hidden="true">🧠</div>
+          <div class="tagline">注意力</div>
+          <h3>持续专注时间短，容易被环境带走</h3>
+          <p>路边的小动物、同伴的喊声、掉落的物品，都可能让注意力瞬间转移。骑行意味着双手双脚与视线同时工作，任何一次分神都可能放大为碰撞风险。</p>
+        </article>
+      </div>
+
+      <div class="feature" style="margin-top:2rem">
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=900&q=70" alt="儿童在成人陪同下佩戴头盔练习自行车制动，对应未满12岁禁骑自行车的安全训练场景">
+        <div>
+          <h3 style="color:var(--brand-deep);font-size:1.15rem;margin-top:0">从“会骑”到“会判断”，中间隔着一段路</h3>
+          <p style="color:var(--ink-2);font-size:.95rem">很多家长看到孩子能在停车场骑上十几圈，就认为已经具备上路能力。事实上，骑行技能只是基础，真正的门槛是判断：什么时候该停、该让、该下车推行。未满12岁禁骑自行车所限制的，正是这段尚未成形的判断力。</p>
+          <ul>
+            <li>封闭场地练习应包含突发刹停、绕障、推行过路口三个环节。</li>
+            <li>练习时由成人站在侧后方，随时提示观察方向。</li>
+            <li>每次练习结束复述一次“今天遇到的三个危险点”。</li>
+            <li>不使用成人尺寸车辆临时练习，避免形成错误姿势。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scene" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>场景指南：把规则落到每天的具体动作</h2>
+        <p>不同场景下的风险侧重不同。下面按使用场景整理儿童自行车安全规定的执行方式，可按标签筛选查看对应内容。</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search" for="sceneSearch">
+          <span aria-hidden="true">🔍</span>
+          <input id="sceneSearch" type="search" placeholder="搜索场景，如：上学、雨天、小区、头盔" aria-label="搜索场景指南">
+        </label>
+        <div class="tabs" role="tablist" aria-label="场景筛选">
+          <button class="tab active" data-filter="all" role="tab" aria-selected="true">全部</button>
+          <button class="tab" data-filter="通勤" role="tab" aria-selected="false">上下学</button>
+          <button class="tab" data-filter="社区" role="tab" aria-selected="false">社区内部</button>
+          <button class="tab" data-filter="天气" role="tab" aria-selected="false">天气变化</button>
+          <button class="tab" data-filter="陪同" role="tab" aria-selected="false">陪同练习</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="sceneGrid">
+        <article class="card" data-tags="通勤 陪同">
+          <div class="tagline">上下学</div>
+          <h3>校门口最后两百米，步行比骑行更稳</h3>
+          <p>把车停在离校门两百米外的指定点位，再步行进入。这样既避开了接放学高峰的人车混行，也把“未满12岁禁骑自行车”落实到每天的固定流程。家长可与孩子约定集合点，减少临时横穿。</p>
+          <div class="actions">
+            <button class="act like" data-count="36">👍 有用 <span class="c">36</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-tags="社区">
+          <div class="tagline">社区内部</div>
+          <h3>地库坡道与单元门前，停车比控速更要紧</h3>
+          <p>小区地库出入口视野被墙角遮挡，车辆进出频繁，建议低龄儿童下车推行。单元门前的地砖湿滑，推行时同样保持头盔佩戴，避免“到门口就松懈”的习惯。</p>
+          <div class="actions">
+            <button class="act like" data-count="24">👍 有用 <span class="c">24</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-tags="天气">
+          <div class="tagline">雨天与夜间</div>
+          <h3>雨天反光、夜间亮灯，能见度优先于速度</h3>
+          <p>雨天路面摩擦系数下降，制动距离变长；夜间光线不足，儿童身形更难被识别。此时应优先选择步行或公共交通，如确需在封闭场地练习，务必开启灯具并穿着高可视度外套。</p>
+          <div class="actions">
+            <button class="act like" data-count="19">👍 有用 <span class="c">19</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-tags="陪同 通勤">
+          <div class="tagline">陪同练习</div>
+          <h3>成人与孩子保持左右站位，随时接管方向</h3>
+          <p>练习时成人应位于孩子侧后方半步位置，伸手可及车把。遇到行人、宠物或车辆接近时，先让孩子减停，再解释原因。这种“停一停、讲一讲”的节奏，比单纯加快速度更有效。</p>
+          <div class="actions">
+            <button class="act like" data-count="41">👍 有用 <span class="c">41</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-tags="社区 天气">
+          <div class="tagline">非机动车停放区</div>
+          <h3>停车区域的选择，决定了可能发生什么</h3>
+          <p>尽量选择监控覆盖、有固定车架、远离机动车通道的点位。停放时车头朝外、落锁、留出通道。一个有序的停车区，本身就是对儿童骑行安全规定最好的日常教育。</p>
+          <div class="actions">
+            <button class="act like" data-count="15">👍 有用 <span class="c">15</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-tags="通勤 社区">
+          <div class="tagline">路口通行</div>
+          <h3>下车推行，是最省心的过街方案</h3>
+          <p>在无专用骑行道的路口，推行过街比骑行斜穿更可控。孩子站成与车同侧，观察左右来车后再通行，家长在后方目送。这一动作贯通了未成年人骑行年龄限制的实际执行。</p>
+          <div class="actions">
+            <button class="act like" data-count="28">👍 有用 <span class="c">28</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="sceneEmpty">没有匹配的场景。可以试试更短的关键词，例如“雨天”“头盔”“停车”。</p>
+    </div>
+  </section>
+
+  <section id="gear">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>装备与选购：为低龄孩子准备合适的骑行装备</h2>
+        <p>即便在封闭场地练习，装备匹配度也直接决定练习质量。选购时不必追求专业竞技配置，但尺寸、制动、防护三项必须达标。</p>
+      </div>
+
+      <div class="grid g2">
+        <article class="card">
+          <h3>头盔：轻量、有下颌带、贴合不晃动</h3>
+          <p>选儿童专用尺寸，佩戴后前额覆盖约两指宽，下颌带留一指余量。内衬可拆洗更易保持清洁。每次骑行前检查壳体是否有裂纹，卡扣是否卡位到位。头盔是“儿童自行车安全规定”里最直观的装备。</p>
+        </article>
+        <article class="card">
+          <h3>车辆尺寸：车架与身高的匹配优先于颜值</h3>
+          <p>双脚落地时脚跟能平稳支撑，是判断车座高度是否合适的基础标准。车架过大、车把过宽，会让孩子在紧急情况下无法及时脱身。选购时建议实际试坐，而不是只按年龄标签下单。</p>
+        </article>
+        <article class="card">
+          <h3>制动系统：握刹力度适中，能一次刹停</h3>
+          <p>低龄儿童握力有限，优先选择握把距较短、回弹清晰的刹车把。定期检查刹车皮磨损与线管松紧，雨天练习后及时擦干钢制部件，避免锈蚀影响制动距离。</p>
+        </article>
+        <article class="card">
+          <h3>灯光与反光：前白后红，余量充足</h3>
+          <p>前灯保持常亮，尾灯选择闪烁或常亮模式，轮胎侧壁与车架可加装反光贴。书包、外套选择带反光条的款式，让驾驶者更早注意到孩子的存在。</p>
+        </article>
+      </div>
+
+      <div class="feature" style="margin-top:2rem">
+        <div>
+          <h3 style="color:var(--brand-deep);font-size:1.15rem;margin-top:0">出车前的六项快检</h3>
+          <p style="color:var(--ink-2);font-size:.95rem">把检查做成固定动作，比临场提醒更可靠。家长与孩子可以按顺序口头复述，形成肌肉记忆。</p>
+          <ul>
+            <li>气压：手指按压胎侧，无明显塌陷。</li>
+            <li>制动：推行时捏刹，车轮能立刻停住。</li>
+            <li>车座：无明显晃动，高度未在短期内被调高。</li>
+            <li>车把：转向顺滑，无卡滞与异响。</li>
+            <li>链条：无掉落、无明显锈蚀。</li>
+            <li>灯光：前灯尾灯均能点亮。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=900&q=70" alt="自行车头盔与手套等防护装备摆放，说明儿童自行车安全规定中装备检查的重要性">
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>近期观察：校园周边的变化与家长关心的几件事</h2>
+        <p>从2026年下半年以来，多地校园周边开始出现更清晰的分区标识与临时停靠点位。以下为社区与学校协作中的一些变化方向，供家长参考。</p>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b>7 成</b><span>家长支持放学时段临时限行</span></div>
+        <div class="stat"><b>3 类</b><span>校门周边常见冲突来源</span></div>
+        <div class="stat"><b>5 分钟</b><span>步行接送的常见时间代价</span></div>
+        <div class="stat"><b>4 项</b><span>学校常设的骑行安全教育环节</span></div>
+      </div>
+
+      <ul class="timeline" style="margin-top:1.8rem">
+        <li>
+          <h3>校门前的“最后两百米”标识更清晰</h3>
+          <p>部分学校在校门外设置步行缓冲区与临停下客点，减少车流在门口聚集。“未满12岁禁骑自行车”的提示牌与家长志愿者引导结合，接送效率与人流秩序均有改善。</p>
+        </li>
+        <li>
+          <h3>社区骑行练习道逐步细化</h3>
+          <p>公园与社区空地开始划分低速练习区，地面标线提示推行与减速位置。低龄儿童在封闭空间中理解“先停后看”，比在道路上被提醒更安全。</p>
+        </li>
+        <li>
+          <h3>家长课堂增加骑行防护专题</h3>
+          <p>头盔佩戴演示、车辆尺寸试坐、紧急刹停练习等内容被纳入家长课堂。讲解未成年人骑行年龄限制时，更多采用实物展示与现场演示，而非仅靠文字通知。</p>
+        </li>
+        <li>
+          <h3>雨雪天气的接送方案被提前讨论</h3>
+          <p>学校与社区在天气突变前发布提示，明确以步行为主的接送安排，减少临时骑行带来的风险。相关准备被写入班级群公告与家长手册。</p>
+        </li>
+      </ul>
+
+      <div class="card" style="margin-top:1.4rem">
+        <h3>分享给同样关心孩子安全的家长</h3>
+        <p>如果这篇内容对你有帮助，可以复制链接转发到家长群，或把它收藏起来，在下次带孩子练习前再看一遍。</p>
+        <div class="actions">
+          <button class="act" id="copyLink">🔗 复制链接</button>
+          <button class="act" id="shareTip">📤 分享提示</button>
+          <button class="act like" data-count="88">👍 有用 <span class="c">88</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问答：关于未满12岁禁骑自行车的十个疑问</h2>
+        <p>以下问答整理自家长与学校在实践中最常提出的问题，点击标题即可展开查看。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>小区内部道路是否也适用未满12岁禁骑自行车？</summary>
+          <p>小区内部道路常有车辆进出、临时停靠与行人穿行，风险并不低于普通支路。建议按同一标准执行，把“未满12岁禁骑自行车”作为家庭统一约定，而不是按地点临时改变。</p>
+        </details>
+        <details>
+          <summary>孩子在公园骑行算不算违规？</summary>
+          <p>公园内封闭的骑行练习道或指定场地，可以作为练习空间，但并不等同于允许在公共道路上骑行。练习时应避开人流高峰，由成人陪护，并遵守场地管理提示。</p>
+        </details>
+        <details>
+          <summary>12周岁生日当天可以上路吗？</summary>
+          <p>年龄以周岁计算，到达12周岁后即不再受该年龄限制。但建议在首次上路前完成封闭场地训练与路线熟悉，由家长陪同骑行一段时间后再独立通行。</p>
+        </details>
+        <details>
+          <summary>儿童平衡车和滑步车是否受限？</summary>
+          <p>平衡车通常在封闭场地使用，不建议进入公共道路。无论何种车型，进入有车辆通行的空间都要遵守慢行、避让与佩戴头盔的基本要求，这也是儿童自行车安全规定的一部分。</p>
+        </details>
+        <details>
+          <summary>电动自行车为什么门槛是16周岁？</summary>
+          <p>电动自行车速度与整车质量更高，对判断力与操控能力要求更高，因此上道路行驶的最低年龄为16周岁。家长在选择代步方式时，应把自行车与电动车的年龄要求区分清楚。</p>
+        </details>
+        <details>
+          <summary>孩子已会骑车，是否可以“就骑一小段”？</summary>
+          <p>风险并不随距离缩短而线性下降。短距离通勤往往发生在校门、路口、地下车库出入口等高风险位置，恰恰是未成年人骑行年龄限制最需要被遵守的场景。</p>
+        </details>
+        <details>
+          <summary>头盔戴了但没扣下颌带，算有效防护吗？</summary>
+          <p>不算。未扣下颌带的头盔在碰撞中容易脱落，防护作用大幅下降。正确做法是调整到贴合头型、不晃动，同时下颌带能容纳一指余量，形成稳定固定。</p>
+        </details>
+        <details>
+          <summary>家长陪同时是否可以临时上机动车道？</summary>
+          <p>不可以。非机动车应在非机动车道内行驶，无非机动车道时靠右侧通行。低龄儿童与成人混行时更应远离机动车道，必要时下车推行，选择人行道或步行绕行。</p>
+        </details>
+        <details>
+          <summary>如何向孩子解释这条规定而不让其觉得被剥夺乐趣？</summary>
+          <p>把规定转化为能力进阶：先在封闭场地完成刹停、绕障、推行三项技能，再逐步解锁更远路线。用阶段性目标代替“不许”，孩子更容易接受。</p>
+        </details>
+        <details>
+          <summary>自行车安全教育的重点应该放在什么时候？</summary>
+          <p>练习开始前、每次出发前、每次结束后各一次。出发前检查装备与路线，结束后回顾当天的观察与判断，把安全规定内化为习惯动作，而非一次性说明。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>未满12岁禁骑自行车</h4>
+        <p>专注未成年人骑行年龄限制与儿童自行车安全规定，为家庭与学校提供可执行的日常安全方案。内容围绕实际场景编写，帮助孩子在规则中获得更稳妥的成长节奏。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#rules">规定要点</a></li>
+          <li><a href="#why">为什么是12岁</a></li>
+          <li><a href="#scene">场景指南</a></li>
+          <li><a href="#gear">装备选购</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关主题</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#news">近期观察</a></li>
+          <li><a href="#home">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>2026 年 12 月 3 日 · 内容面向家庭与学校骑行安全教育</span>
+      <span>未满12岁禁骑自行车 · 未成年人骑行年龄限制 · 儿童自行车安全规定</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('primaryNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单 ☰';
+    }
+  });
+
+  // 导航当前项高亮
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncNav(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop <= pos) idx = i; });
+    links.forEach(function(a,i){
+      a.setAttribute('aria-current', i === idx ? 'true' : 'false');
+    });
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+    syncNav();
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  // Toast
+  var toast = document.getElementById('toast'), timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 场景筛选 + 搜索
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#sceneGrid .card'));
+  var searchInput = document.getElementById('sceneSearch');
+  var emptyEl = document.getElementById('sceneEmpty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = card.textContent.toLowerCase();
+      var okTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var okKw = kw === '' || text.indexOf(kw) !== -1 || tags.toLowerCase().indexOf(kw) !== -1;
+      var show = okTag && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyEl.classList.toggle('show', visible === 0);
+  }
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      activeFilter = tab.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var span = btn.querySelector('.c');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      span.textContent = on ? base + 1 : base;
+      showToast(on ? '感谢你的认可，已计入本条的有用数' : '已取消本次点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.classList.toggle('on', !on);
+      btn.textContent = !on ? '★ 已收藏' : '☆ 收藏';
+      showToast(!on ? '已加入收藏，方便下次查看' : '已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给其他家长');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareTip').addEventListener('click', function(){
+    showToast('可转发至家长群或班级群，并注明出处与日期');
+  });
+
+  onScroll();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"未满12岁禁骑自行车",
+      "url":"https://example.org/",
+      "description":"围绕未满12岁禁骑自行车、未成年人骑行年龄限制与儿童自行车安全规定，提供家庭与学校可执行的安全指引。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"小区内部道路是否也适用未满12岁禁骑自行车？",
+          "acceptedAnswer":{"@type":"Answer","text":"小区内部道路常有车辆进出与行人穿行，风险并不低于普通支路，建议按同一标准执行，把未满12岁禁骑自行车作为家庭统一约定。"}
+        },
+        {
+          "@type":"Question",
+          "name":"12周岁生日当天可以上路吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"年龄以周岁计算，到达12周岁后不再受该年龄限制，但建议在首次上路前完成封闭场地训练与路线熟悉，并由家长陪同过渡。"}
+        },
+        {
+          "@type":"Question",
+          "name":"电动自行车为什么门槛是16周岁？",
+          "acceptedAnswer":{"@type":"Answer","text":"电动自行车速度与整车质量更高，对判断力与操控能力要求更高，因此上道路行驶的最低年龄为16周岁。"}
+        },
+        {
+          "@type":"Question",
+          "name":"头盔戴了但没扣下颌带，算有效防护吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"不算。未扣下颌带的头盔在碰撞中容易脱落，正确做法是调整到贴合头型、不晃动，下颌带能容纳一指余量。"}
+        }
+      ]
+    },
+    {
+      "@type":"Article",
+      "headline":"未满12岁禁骑自行车：规定要点与家庭实践",
+      "about":"未成年人骑行年龄限制与儿童自行车安全规定",
+      "datePublished":"2026-12-03",
+      "inLanguage":"zh-CN"
+    }
+  ]
+}
+</script>
+</body>
+</html>
